@@ -1,7 +1,7 @@
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  site: 'https://The-Talent-Leader.github.io',
+  site: 'https://www.thetalentleader.com',
   output: 'static',
   trailingSlash: 'always',
 });
