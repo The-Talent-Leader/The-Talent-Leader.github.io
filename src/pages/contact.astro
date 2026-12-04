@@ -2,13 +2,12 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 
-<BaseLayout title="Contact Us — The Talent Leader">
+<BaseLayout title="Contact Us | The Talent Leader">
   <section class="page-hero">
     <div class="container">
-      <span class="section-label">Get in Touch</span>
       <h1>Contact Us</h1>
       <p class="page-intro">
-        Ready to explore how we can support your HR team? Send us a message and we’ll be in touch.
+        Ready to explore how we can support your people? Send us a message and we’ll be in touch.
       </p>
     </div>
   </section>
@@ -18,7 +17,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       <div class="contact-info">
         <h2>Start a conversation</h2>
         <p>
-          We work with Heads of HR, CHROs, and their direct reports across Southeast Asia and Australia.
+          We work with organisations and their leaders across Southeast Asia, Australia and beyond.
           Whether you are exploring a public programme, in-house capability build, or online delivery,
           we’d love to hear what you are working on.
         </p>
@@ -30,7 +29,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
       <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
         <input type="hidden" name="access_key" value="b91e9175-25e1-4240-a732-cd521cee003f" />
-        <input type="hidden" name="subject" value="New contact form submission — The Talent Leader" />
+        <input type="hidden" name="subject" value="New contact form submission | The Talent Leader" />
         <input type="hidden" name="from_name" value="The Talent Leader Website" />
         <div class="form-group">
           <label for="name">Name *</label>
@@ -91,7 +90,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       });
       const result = await response.json();
       if (response.ok && result.success) {
-        feedback.textContent = 'Thank you — your message has been sent. We'll be in touch soon.';
+        feedback.textContent = "Thank you. Your message has been sent. We'll be in touch soon.";
         feedback.style.color = '#3a7d44';
         form.reset();
       } else {
